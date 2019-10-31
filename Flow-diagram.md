@@ -1,0 +1,1 @@
+![](https://github.com/IreneGiovanniMercedes/Halloween-Project/blob/master/diagrama%20de%20flujo.png)
