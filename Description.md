@@ -1,4 +1,5 @@
-component description
+In our prototype, we can see an aperture that fills the gap with a moving eye and eyelid that work with the servos. The LEDs turn on when being right in front of the lantern, because of the proximity sensor that’s put on top, same with the eye. The eye is controlled by not one, but two servos, one being for the eyelid going up and down, and another one for the eyeball that goes from light to left. The whole circuit is attached to a methacrylate base inside the lamp. 
+
 
 
 
