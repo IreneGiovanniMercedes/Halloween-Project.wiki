@@ -6,3 +6,6 @@ In our prototype, we can see an aperture as the mouth, and another one that fill
 
 
 ![](https://github.com/IreneGiovanniMercedes/Halloween-Project/blob/master/IMG-7180.PNG)
+
+
+![](https://github.com/IreneGiovanniMercedes/Halloween-Project/blob/master/WhatsApp%20Image%202019-10-31%20at%2021.11.57.jpeg)
