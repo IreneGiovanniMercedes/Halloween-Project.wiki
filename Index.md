@@ -1,6 +1,5 @@
 Welcome to the Halloween-Project wiki!
 ### 
-### 
 
 What are we making?
 ### 
