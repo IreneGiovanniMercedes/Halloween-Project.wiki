@@ -10,3 +10,5 @@
 * 1    PLA (Polylactic acid) for the eye and eyelid
 * 7    Strings
 * 1    Wooden stick
+* 1    Battery holder
+* 1    Protoboard
