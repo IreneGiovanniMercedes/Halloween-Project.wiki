@@ -1,0 +1,4 @@
+Throughout these two weeks, we’ve come through the journey of making something Arduino-powered. Unlike last years Arduino project,  this time we made it interactive, meaning that there’s a reaction in the prototipe when being nearby. This was made possible because of the “proximity sensor”. The project as we made is Halloween inspired, so it’s quite an obvious match for an easy scare. 
+On the other hand, the lights and servos were the ones that made most sense to use, for it’s a lamp, with a crazy-moving eye. 
+
+Although we already have experience working with Arduino, we’ve still had a few ups and downs, not that they weren’t solutionable. For instance,  we had a couple of problems when programming the movement the servos had to follow. We supposedly had done it correctly, however the response was not nearly as expected. It moved freely even when the sensor wasn’t perceiving anything nearby; the lights though did work as expected.
