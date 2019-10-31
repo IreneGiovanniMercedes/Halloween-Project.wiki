@@ -1,8 +1,15 @@
 Welcome to the Halloween-Project wiki!
+### 
+### 
 
-WHAT ARE WE MAKING? (Photo and description) 
-COMPONENTS
-SCHEME OF THE ELECTRICAL CONNECTIONS
-FLOW DIAGRAM
-VIDEO
-REFLECTION
+What are we making?
+### 
+Components
+### 
+Scheme of the electrical connections
+### 
+Flow diagram
+### 
+Video
+### 
+Reflection
